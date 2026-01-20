@@ -1,4 +1,8 @@
-# 📝 Student To-Do Manager (Python)
+👨‍💻 Author:
+S Yogeshwaran
+Class 12 | Computer Science (CBSE)
+
+Aspiring Software Developer# 📝 Student To-Do Manager (Python)
 
 A simple **menu-driven Python application** designed for students to manage their daily tasks efficiently.  
 This project is beginner-friendly and demonstrates core Python concepts.
@@ -21,4 +25,4 @@ This project is beginner-friendly and demonstrates core Python concepts.
 
 ---
 
-## 📂 Project Structure
+
